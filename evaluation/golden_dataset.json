@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is RAG and how does it work?",
+    "ground_truth": "RAG stands for Retrieval-Augmented Generation. It works by first retrieving relevant documents from a knowledge base using semantic search, then passing those documents as context to a language model to generate a grounded answer.",
+    "context": "RAG stands for Retrieval-Augmented Generation. It works by first retrieving relevant documents from a knowledge base using semantic search, then passing those documents as context to a language model to generate a grounded answer.",
+    "source": "sample_doc.pdf"
+  },
+  {
+    "question": "What embedding model is used in this system?",
+    "ground_truth": "The system uses BAAI/bge-large-en-v1.5 for text embeddings, which is a free open-source model that runs locally via sentence-transformers.",
+    "context": "The system uses BAAI/bge-large-en-v1.5 for text embeddings, which is a free open-source model that runs locally via sentence-transformers.",
+    "source": "system_docs.md"
+  },
+  {
+    "question": "Which LLM is used for generating answers?",
+    "ground_truth": "The primary LLM is Llama 3.3 70B accessed via the Groq API, which is free. For long-context queries, Gemini 1.5 Flash via Google AI Studio is used as a fallback.",
+    "context": "The primary LLM is Llama 3.3 70B accessed via the Groq API, which is free. For long-context queries, Gemini 1.5 Flash via Google AI Studio is used as a fallback.",
+    "source": "system_docs.md"
+  },
+  {
+    "question": "How does the reranking step improve retrieval quality?",
+    "ground_truth": "Reranking uses a CrossEncoder model that scores query-document pairs together, providing more precise relevance scores than the initial cosine similarity from vector search. The system uses ms-marco-MiniLM-L-6-v2 which is free and runs locally.",
+    "context": "Reranking uses a CrossEncoder model that scores query-document pairs together, providing more precise relevance scores than the initial cosine similarity from vector search. The system uses ms-marco-MiniLM-L-6-v2 which is free and runs locally.",
+    "source": "system_docs.md"
+  },
+  {
+    "question": "What roles are available in the RBAC system?",
+    "ground_truth": "Three roles exist: Admin (full access — can ingest, delete, query, manage users), Editor (can ingest and query their department's documents), and Viewer (query only).",
+    "context": "Three roles exist: Admin (full access — can ingest, delete, query, manage users), Editor (can ingest and query their department's documents), and Viewer (query only).",
+    "source": "auth_docs.md"
+  }
+]

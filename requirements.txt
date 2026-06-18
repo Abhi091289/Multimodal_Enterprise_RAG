@@ -1,0 +1,58 @@
+# ── Core LLM & LangChain ──────────────────────────────────
+langchain>=0.3.7
+langchain-community>=0.3.7
+langchain-core>=0.3.15
+langchain-openai>=0.2.6
+langchain-google-genai>=2.0.4
+langchain-huggingface>=0.1.2
+langchain-chroma>=0.1.4
+langchain-ollama>=0.2.0
+
+# ── LlamaIndex ────────────────────────────────────────────
+llama-index>=0.11.17
+llama-index-core>=0.11.17
+llama-index-embeddings-huggingface>=0.3.1
+
+# ── Embeddings & Reranking ────────────────────────────────
+# sentence-transformers 5.x = Python 3.14 compatible (released May 2026)
+sentence-transformers>=5.0.0
+# transformers latest supports Python 3.14
+transformers>=4.46.1
+# torch 2.10+ has official Python 3.14 support
+torch>=2.10.0
+Pillow>=10.4.0
+
+# ── Vector Database ───────────────────────────────────────
+chromadb>=0.5.18
+
+# ── Document Parsing ──────────────────────────────────────
+unstructured>=0.16.6
+pymupdf>=1.24.13
+python-docx>=1.1.2
+python-pptx>=1.0.2
+
+# ── Audio Transcription ───────────────────────────────────
+faster-whisper>=1.0.3
+
+# ── FastAPI Backend ───────────────────────────────────────
+fastapi>=0.115.4
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.9.2
+pydantic-settings>=2.6.0
+
+# ── Auth ──────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0
+
+# ── Evaluation ────────────────────────────────────────────
+ragas>=0.2.3
+datasets>=3.1.0
+
+# ── Utilities ─────────────────────────────────────────────
+python-dotenv>=1.0.1
+httpx>=0.27.2
+aiofiles>=24.1.0
+numpy>=1.26.4
+pandas>=2.2.3
+tqdm>=4.67.0
+loguru>=0.7.2
